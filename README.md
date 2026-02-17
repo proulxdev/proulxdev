@@ -1,3 +1,4 @@
+<!-- Animated icons by Lordicon.com -->
 <div style="display:flex; gap:8px; align-items:center; flex-wrap:nowrap;">
 	<img src="apple1/blue-purple.gif" alt="Lavalamp blue purple" width="90" />
 	<img src="apple1/green-blue.gif" alt="Lavalamp green blue" width="90" />
